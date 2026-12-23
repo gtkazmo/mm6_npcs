@@ -1,0 +1,19 @@
+format: 2
+id: mm6_npcs
+name: Might & Magic 6 NPCs as PCs
+version: "1.1"
+api: "1.1"
+save_schema: 1
+compatible_from: "1.0"
+author: gt
+description: >-
+  This mod aims to convert a series of Might & Magic 6 NPCs into playable characters.  On release, it is only
+  the Cultist of Baa, Andover Potbello, from the New Sorpigal tavern, but as I find time I will continue to add more.
+  I have plans to turn a few into dwarves, elves, dark elves, and vampires, as well, so that Might & Magic 6 themed
+  parties can be more than just humans.
+
+idRanges:
+  characters: {begin: 8501, end: 8599}
+
+tables:
+  - {table: character_data, append: tables/character_data.yml}

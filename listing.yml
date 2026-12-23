@@ -1,0 +1,15 @@
+summary: "Converts Might & Magic 6's Andover Potbello into a playable character, with more to come."
+example: false
+description: |
+  The point of this mod is simple: I happen to like a lot of the NPCs you encounter throughout Might & Magic VI,
+  and I want to convert some of them into playable characters. I chose Andover Potbello, the first character that
+  most players talk to, to be the first to be converted.  I have a small list of others I intend to add as well,
+  but that will be surprises for later.
+adds:
+  - "Andover Potbello, Male Human Player Character"
+tags: [characters]
+preview: listing/preview.png
+gallery:
+  - {image: listing/andover.png, caption: "Andover Potbello, ready to see what Baa is REALLY up to"}
+links:
+  source: "https://github.com/gtkazmo/mm6_npcs.git"
