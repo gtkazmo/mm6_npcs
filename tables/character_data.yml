@@ -18,3 +18,23 @@
   right_hand_hold: mm6_npcs_01rhu
   face_prefix: mm6_npcs_01-
   race: 0
+- number: 8502
+  doll_type: 1
+  class: 16
+  voice: 19
+  sex: 1
+  available_at_start: "x"
+  world: mm6
+  body_x: 60
+  body_y: -47
+  background: 6backdol
+  body: mm6_npcs_02bod
+  head: none
+  left_hand_closed: mm6_npcs_02lhd
+  left_hand_hold: mm6_npcs_02lhu
+  left_hand_open: mm6_npcs_02lho
+  right_hand_fingers: mm6_npcs_02rhb
+  right_hand_open: mm6_npcs_02rhd
+  right_hand_hold: mm6_npcs_02rhu
+  face_prefix: mm6_npcs_02-
+  race: 0
