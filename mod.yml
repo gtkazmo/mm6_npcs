@@ -1,16 +1,17 @@
 format: 2
 id: mm6_npcs
 name: Might & Magic 6 NPCs as PCs
-version: "1.2"
+version: "1.3"
 api: "1.1"
 save_schema: 1
 compatible_from: "1.0"
 author: gt
 worlds: [mm6]
 description: >-
-  This mod aims to convert a series of Might & Magic 6 NPCs into playable characters.  As of this release, 1.2,
-  it adds Andover Potbello, the Cultist of Baa from New Sorpigal, and Amber Praetor, the Bard hireling from
-  Free Haven.  More are on the way, keep tuned!
+  This mod aims to convert a series of Might & Magic 6 NPCs into playable characters.  As of this release, 1.3,
+  it adds Andover Potbello the Cultist of Baa from New Sorpigal, Amber Praetor the Bard hireling from
+  Free Haven, and Hitomi Mirumoto the Water Magic Expert Trainer from Free Haven turned Vampire.
+  More are on the way, keep tuned!
 
 idRanges:
   characters: {begin: 8501, end: 8599}
