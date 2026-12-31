@@ -1,4 +1,5 @@
 - number: 8501
+  notes: andover potbello, cultist of baa
   doll_type: 0
   class: 16
   voice: 8
@@ -18,6 +19,7 @@
   face_prefix: mm6_npcs_01-
   race: 0
 - number: 8502
+  notes: amber praetor, bard
   doll_type: 1
   class: 16
   voice: 19
@@ -37,6 +39,7 @@
   face_prefix: mm6_npcs_02-
   race: 0
 - number: 8503
+  notes: hitomi mirumoto, expert water trainer
   doll_type: 1
   class: 16
   voice: 15
@@ -55,3 +58,63 @@
   right_hand_hold: mm6_npcs_03rhu
   face_prefix: mm6_npcs_03-
   race: 1
+- number: 8504
+  notes: winston historian, duelists edge associate
+  doll_type: 4
+  class: 16
+  voice: 37
+  sex: 0
+  available_at_start: "x"
+  body_x: 43
+  body_y: -43
+  background: 6backdol
+  body: mm6_npcs_04bod
+  head: none
+  left_hand_closed: mm6_npcs_04lhd
+  left_hand_hold: mm6_npcs_04lhu
+  left_hand_open: mm6_npcs_04lho
+  right_hand_fingers: mm6_npcs_04rhb
+  right_hand_open: mm6_npcs_04rhd
+  right_hand_hold: mm6_npcs_04rhu
+  face_prefix: mm6_npcs_04-
+  race: 9
+- number: 8505
+  notes: li tizare, expert earth trainer
+  doll_type: 0
+  class: 16
+  voice: 49
+  sex: 0
+  available_at_start: "x"
+  body_x: 29
+  body_y: -34
+  background: 6backdol
+  body: mm6_npcs_05bod
+  head: none
+  left_hand_closed: mm6_npcs_05lhd
+  left_hand_hold: mm6_npcs_05lhu
+  left_hand_open: mm6_npcs_05lho
+  right_hand_fingers: mm6_npcs_05rhb
+  right_hand_open: mm6_npcs_05rhd
+  right_hand_hold: mm6_npcs_05rhu
+  face_prefix: mm6_npcs_05-
+  race: 7
+- number: 8506
+  notes: blaze the ring master
+  doll_type: 5
+  class: 10
+  voice: 24
+  sex: 0
+  available_at_start: "x"
+  body_x: 0
+  body_y: 0
+  background: mm6_npcs_06bg
+  body: mm6_npcs_06bod
+  head: none
+  left_hand_closed: none
+  left_hand_hold: none
+  left_hand_open: none
+  right_hand_fingers: none
+  right_hand_open: none
+  right_hand_hold: none
+  face_prefix: mm6_npcs_06-
+  race: 5

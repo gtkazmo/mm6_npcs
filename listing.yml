@@ -1,18 +1,21 @@
-summary: "Converts a small selection of Might & Magic 6's NPCs into playable character."
+summary: "Converts a small selection of Might & Magic 6's NPCs into playable characters."
 example: false
 description: |
   The point of this mod is simple: I happen to like a lot of the NPCs you encounter throughout Might & Magic VI,
-  and I want to convert some of them into playable characters. So far I have added Andover Potbello the Cultist
-  of Baa from New Sorpigal, Amber Praetor the Bard hireling from Free Haven, and Hitomi Mirumoto the Water Magic
-  Expert Trainer from Free Haven (as a Vampire).  More will continue to show up as long as I keep having fun!
+  and I want to convert some of them into playable characters. As of this release there are now six characters
+  added from around Enroth, ready to set out on their own adventures!
 adds:
-  - "Andover Potbello, Male Human Player Character"
-  - "Amber Praetor the Bard, Female Human Player Character"
+  - "Andover Potbello the Cultist of Baa, Male Human"
+  - "Amber Praetor the Bard, Female Human"
+  - "Hitomi Mirumoto the Expert Water Trainer, Female Vampire"
+  - "Winston Historian the Duelist's Edge Affiliate, Male Dwarf"
+  - "Li Tizare the Expert Earth Trainer, Male Elf"
+  - "Blaze the Circus Ring Master, Male Dragon"
 tags: [npcs]
 preview: listing/preview.png
 gallery:
-  - {image: listing/andover.png, caption: "Andover Potbello, ready to see what Baa is REALLY up to"}
-  - {image: listing/amber.png, caption: "Amber Praetor the Bard, setting out to write her own story"}
-  - {image: listing/hitomi.png, caption: "Hitomi Mirumoto the Teacher, freshly turned to vampirism"}
+  - {image: listing/andover.png, caption: "Andover Potbello the Cultist of Baa & Amber Praetor the Bard"}
+  - {image: listing/amber.png, caption: "Hitomi Mirumoto & Li Tizare, Magic Trainers of Free Haven"}
+  - {image: listing/hitomi.png, caption: "Winston Historian the Duelist & Blaze the Ring Master"}
 links:
   source: "https://github.com/gtkazmo/mm6_npcs.git"
